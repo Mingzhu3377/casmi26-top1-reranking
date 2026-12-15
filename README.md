@@ -24,10 +24,10 @@ For a fixed pair of distinct structures, every swap has exactly three possible o
 | First | −0.5 |
 | Anywhere else, including absent | 0 |
 
-For $N$ queries, including every abstention, the exact change is
+Let $N_{2\to1}$ count correct structures promoted from second to first and $N_{1\to2}$ count those demoted from first to second. The total $N$ includes every query, even when the head abstains.
 
 $$
-\Delta \mathrm{MRR@25} = \frac{\mathrm{fixes}-\mathrm{breaks}}{2N}.
+\Delta \mathrm{MRR@25} = \frac{N_{2\to1} - N_{1\to2}}{2N}
 $$
 
 That gives us a training target. Only pairs containing the answer distinguish the two actions. At inference the answer is unknown, so the model scores every eligible pair. A score above 0.5 favors the runner-up, conditional on one of the two being correct. It says nothing about the chance that either candidate is correct in absolute terms.
