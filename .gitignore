@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env*
+*.parquet
+*.np[yz]
+*.pt
+*.ipynb
+*.zip
+*.log
+.pytest_cache/
+.ruff_cache/

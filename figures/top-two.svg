@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="508" viewBox="0 0 1240 508" role="img" aria-labelledby="title desc">
+  <title id="title">Keep or swap the first two candidates?</title>
+  <desc id="desc">The head combines six score features with six reciprocal ranks. Switching only the order of A and B in the PubChem shortlist flips the synthetic decision. C and D stay in place.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path fill="#334961" d="M0 0L10 5L0 10L2 5Z"/></marker>
+    <g id="A"><rect width="40" height="38" rx="6" fill="#dce9fc" stroke="#90b2e5"/><text x="20" y="27" text-anchor="middle" font-size="23" fill="#224f8a" font-weight="bold">A</text></g>
+    <g id="B"><rect width="40" height="38" rx="6" fill="#cceee4" stroke="#61b49c"/><text x="20" y="27" text-anchor="middle" font-size="23" fill="#116656" font-weight="bold">B</text></g>
+    <g id="tail"><rect width="40" height="38" rx="6" fill="#f0f3f7"/><rect x="46" width="40" height="38" rx="6" fill="#f0f3f7"/><text y="27" text-anchor="middle" fill="#56687c" font-size="22"><tspan x="20">C</tspan><tspan x="66">D</tspan></text></g>
+    <g id="line"><path d="M0 0H58" stroke="#334961" stroke-width="2.5" marker-end="url(#arrow)"/></g>
+  </defs>
+  <rect width="1240" height="508" fill="#fff"/>
+  <g font-family="Arial,Helvetica,sans-serif" fill="#192b40">
+    <text x="36" y="46" font-size="26" font-weight="bold">a   What the head sees</text>
+    <text x="37" y="85" font-size="20" font-weight="bold">Final tail sort</text>
+    <use href="#A" x="38" y="109"/><use href="#B" x="84" y="109"/><use href="#tail" x="130" y="109"/>
+    <text x="37" y="177" font-size="18" fill="#45596c">A leads, B challenges</text>
+    <g fill="none" stroke="#334961" stroke-width="2.3" marker-end="url(#arrow)">
+      <path d="M224 128H244V93H281"/><path d="M244 128V179H281"/>
+      <path d="M668 93H710V124H747"/><path d="M668 179H710V148H747"/>
+      <path d="M948 136H990"/>
+    </g>
+    <rect x="290" y="60" width="369" height="66" rx="8" fill="#e5effc" stroke="#8cafd8"/>
+    <rect x="290" y="146" width="369" height="66" rx="8" fill="#def3ec" stroke="#83bea9"/>
+    <g text-anchor="middle">
+      <text x="474" y="86" font-size="20" font-weight="bold">6 position and score features</text>
+      <text x="474" y="112" font-size="18">Prior rank · 3 gaps · 2 vote counts</text>
+      <text x="474" y="172" font-size="20" font-weight="bold">6 source features</text>
+      <text x="474" y="198" font-size="18">2 candidates × 3 retrieval lists</text>
+      <rect x="757" y="85" width="181" height="101" rx="9" fill="#fff0c8" stroke="#cb9b3e"/>
+      <text x="847" y="118" font-size="21" font-weight="bold">Logistic head</text>
+      <text x="847" y="145" font-size="18">12 weights</text>
+      <text x="847" y="169" font-size="18">+ 1 intercept</text>
+      <text x="1102" y="111" font-size="21" font-weight="bold">Swap if eligible</text>
+      <text x="1102" y="139" font-size="21" font-weight="bold">and logit &gt; 0</text>
+      <text x="1102" y="168" font-size="18" fill="#45596c">Otherwise keep A</text>
+    </g>
+    <path d="M35 239H1205" stroke="#cbd4de" stroke-width="1.5"/>
+    <text x="36" y="280" font-size="26" font-weight="bold">b   One change in a synthetic example</text>
+    <text x="1204" y="280" font-size="18" fill="#45596c" text-anchor="end">Same scores · same engine ranks · same candidate set</text>
+    <g font-size="19" font-weight="bold">
+      <text x="39" y="323">PubChem order</text><text x="358" y="323">Reciprocal ranks (A, B)</text>
+      <text x="736" y="323">Head score</text><text x="1003" y="323">Final order</text>
+    </g>
+    <use href="#B" x="40" y="343"/><use href="#tail" x="86" y="343"/><use href="#A" x="178" y="343"/>
+    <use href="#A" x="40" y="406"/><use href="#tail" x="86" y="406"/><use href="#B" x="178" y="406"/>
+    <use href="#line" x="255" y="362"/><use href="#line" x="255" y="425"/>
+    <g font-size="23" text-anchor="middle">
+      <text x="457" y="370">(0.25, 1.00)</text><text x="457" y="433">(1.00, 0.25)</text>
+      <text x="789" y="370" font-weight="bold" fill="#116656">0.7801</text>
+      <text x="789" y="433" font-weight="bold" fill="#224f8a">0.0180</text>
+    </g>
+    <use href="#line" x="605" y="362"/><use href="#line" x="605" y="425"/>
+    <use href="#line" x="898" y="362"/><use href="#line" x="898" y="425"/>
+    <use href="#B" x="1004" y="343"/><use href="#A" x="1050" y="343"/><use href="#tail" x="1096" y="343"/>
+    <use href="#A" x="1004" y="406"/><use href="#B" x="1050" y="406"/><use href="#tail" x="1096" y="406"/>
+    <text x="37" y="484" font-size="18" fill="#45596c">The two scores come from the released coefficients. Only the PubChem order changes. Positions 3 and 4 stay fixed.</text>
+  </g>
+</svg>

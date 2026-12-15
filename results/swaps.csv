@@ -1,0 +1,5 @@
+condition,runner_up_led_pubchem,queries,swaps,fixes,breaks
+C2,yes,66,10,0,4
+C2,no,896,59,42,4
+C3,yes,146,112,101,2
+C3,no,816,47,5,6
